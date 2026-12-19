@@ -19,7 +19,7 @@ For detailed information on the underlying REST API, endpoints, and authenticati
 ## Installation
 
 ```bash
-npm install github:Businnect/letit_typescript
+npm install @businnect/letit
 ```
 
 ## Quick Start
@@ -29,7 +29,7 @@ npm install github:Businnect/letit_typescript
 Create a client with your API token and optional base URL.
 
 ```ts
-import { createClient } from "letit";
+import { createClient } from "@businnect/letit";
 
 const client = createClient({
 	apiKey: "your-api-token",
@@ -44,7 +44,7 @@ The SDK handles multipart form creation and file uploads for job posting request
 ```ts
 import { readFile } from "node:fs/promises";
 
-import { createClient, type FilePayload } from "letit";
+import { createClient, type FilePayload } from "@businnect/letit";
 
 const client = createClient({
 	apiKey: "your-api-token",
@@ -76,7 +76,7 @@ console.log(`Job created successfully: ${response.slug}`);
 Create a micropost with a title, body, and optional media attachment.
 
 ```ts
-import { createClient } from "letit";
+import { createClient } from "@businnect/letit";
 
 const client = createClient({
 	apiKey: "your-api-token",
@@ -97,7 +97,7 @@ console.log(`Post created with ID: ${response.public_id}`);
 Toggle your vote for a micropost using its public ID.
 
 ```ts
-import { createClient } from "letit";
+import { createClient } from "@businnect/letit";
 
 const client = createClient({
 	apiKey: "your-api-token",
@@ -113,7 +113,7 @@ console.log(`Current vote state: ${vote.user_voted}`);
 Retrieve public admin blogs and apply optional filters such as title, category, and pagination.
 
 ```ts
-import { createClient } from "letit";
+import { createClient } from "@businnect/letit";
 
 const client = createClient({
 	apiKey: "your-api-token",
@@ -135,7 +135,7 @@ console.log(`Loaded ${blogs.list.length} blogs out of ${blogs.total_list}`);
 Retrieve a single public admin blog by slug. The API may return `null` if no article matches.
 
 ```ts
-import { createClient } from "letit";
+import { createClient } from "@businnect/letit";
 
 const client = createClient({
 	apiKey: "your-api-token",

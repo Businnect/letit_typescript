@@ -1,5 +1,5 @@
 {
-  "name": "letit",
+  "name": "@businnect/letit",
   "version": "0.0.1",
   "description": "A professional TypeScript client for the LetIt API, featuring high-performance support for Microposts and Job management.",
   "license": "MIT",
