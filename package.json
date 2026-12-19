@@ -1,0 +1,48 @@
+{
+  "name": "letit",
+  "version": "0.0.1",
+  "description": "A professional TypeScript client for the LetIt API, featuring high-performance support for Microposts and Job management.",
+  "license": "MIT",
+  "author": "Businnect <support@businnect.com>",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "test": "vitest run --config vitest.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "library",
+    "sdk"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://letit.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Businnect/letit_typescript.git"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
