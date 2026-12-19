@@ -19,7 +19,7 @@ For detailed information on the underlying REST API, endpoints, and authenticati
 ## Installation
 
 ```bash
-npm install letit
+npm install github:Businnect/letit_typescript
 ```
 
 ## Quick Start
